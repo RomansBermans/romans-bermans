@@ -1,0 +1,157 @@
+---
+layout: false
+title: Czy człowiek nadąży za AI?
+description: Czy człowiek nadąży za AI? Model dopisuje słowo po słowie i nic po drodze nie sprawdza, czy to prawda.
+date: 2026-12-03
+image: images/0.jpg
+lang: pl
+og_type: article
+bubble_width: { me: 452, ai: 476 }
+t:
+  rest: &rest "tysiące innych"
+  question: "Czy człowiek nadąży za AI?"
+  trustTitle: "Czy tej odpowiedzi można zaufać?"
+  agentName: "Agent"
+  ask: "Odrzuć oczekujący wniosek urlopowy pracownika X."
+  reply: "Nie ma żadnych oczekujących wniosków urlopowych."
+  logName: "Dziennik Zdarzeń"
+  prompt: "polecenie"
+  systemQueries: "zapytania do systemu"
+  result: "lista: 0 wyników"
+  answer: "odpowiedź"
+  seesCap: "Co widzi menedżer"
+  happenedCap: "Co się stało"
+  trustPunch: "Agent niczego nie sprawdził, a mimo to odpowiedział."
+  numTitle: "Co jest po drugiej stronie?"
+  insideCap: "Co jest w środku"
+  numPunch: "Agent to program oparty na modelu językowym. Model widzi tylko liczby."
+  flowTitle: "Od polecenia do odpowiedzi"
+  redraw: "losuj jeszcze raz"
+  rail: ["Kontekst", "Tokeny", "Wektory", "Warstwy", "Szanse", "Losowanie", "Pętla"]
+  instructions: "instrukcje agenta"
+  tools: "dostępne narzędzia"
+  history: "historia rozmowy"
+  okTitle: "Ta sama odpowiedź, tym razem zweryfikowana"
+  okPunch: "Różni się tylko dziennik zdarzeń."
+  seeTitle: "Co dostaje model"
+  model: "Model"
+  agent: "Agent"
+  system: "System"
+  calls: "wywołania"
+  queries: "zapytania"
+  text: "kontekst"
+  query: "zapytaj system"
+  seePunch: "Model zwykle prosi o dane, ale nie zawsze. Tak czy inaczej nic nie sprawdza odpowiedzi."
+  rolesTitle: "Jeden agent, trzy role"
+  answers: "Odpowiada"
+  acts: "Wykonuje"
+  decides: "Decyduje"
+  whereTitle: "Gdzie błąd jest tani, a gdzie drogi"
+  cheapCap: "Tani"
+  cheap: ["konspekt", "notatka", "plan", "szkic"]
+  costlyCap: "Drogi"
+  costly: ["email", "płatność", "rezerwacja", "zamówienie"]
+  cheapNote: "Widać go od razu"
+  costlyNote: "Widać go dopiero po fakcie"
+  wherePunch: "Im więcej agent może, tym więcej kosztują jego błędy."
+  speedTitle: "Dlaczego człowiek nie nadąży?"
+  readsCap: "Człowiek czyta"
+  writesCap: "Agent pisze"
+  perMinute: "słów na minutę"
+  speedPunch: "Do tego agent prowadzi tysiące rozmów naraz."
+  readTitle: "Kto czyta to, co pisze agent?"
+  readWrites: "Nadawca"
+  readExpands: "Agent nadawcy"
+  readSums: "Agent odbiorcy"
+  readReads: "Odbiorca"
+  readActs: ["Pisze 3 punkty.", "Rozwija do 2 stron.", "Skraca do 3 punktów.", "Czyta 3 punkty."]
+  readPunch: "Żaden człowiek nie przeczytał tych 2 stron. Modelowi zapłacono dwa razy."
+  whoTitle: "Kto ponosi ryzyko?"
+  human: "Człowiek"
+  stake: ["pieniądze", "praca", "reputacja", "zaufanie"]
+  humanNote: "Ma coś do stracenia"
+  agentNote: "Nie ma nic do stracenia"
+  whoPunch: "Błąd popełnia agent. Odpowiada za to człowiek."
+  checkTitle: "Trzy pytania, zanim zaufa się agentowi"
+  checkLog: "Czy jest dziennik zdarzeń?"
+  checkUndo: "Czy da się to cofnąć?"
+  checkOwner: "Kto jest odpowiedzialny?"
+  checksTitle: "Kto co sprawdza?"
+  codeCap: "System"
+  counted: ["daty", "kwoty", "limity", "zapytania"]
+  humanCap: "Człowiek"
+  codeNote: "To, co da się policzyć"
+  humanCheckNote: "To, czego nie da się cofnąć"
+  checksPunch: "System sprawdza wszystko, co się da. Człowiek sprawdza to, czego nie da się cofnąć."
+  endA: "Człowiek nie nadąży."
+  endB: "Człowiek może sprawdzać."
+  back: "Wstecz"
+  next: "Dalej"
+  rotate: "Obróć telefon"
+  exitLabel: "Teksty"
+  tokens:
+    - ["Od", 5021]
+    - ["rzuć", 887]
+    - ["oczekujący", 19037]
+    - ["wniosek", 2256]
+    - ["urlop", 4410]
+    - ["owy", 733]
+    - ["pracownika", 9164]
+    - ["X", 55]
+    - [".", 13]
+  first: [["Nie", 74], ["Brak", 10], ["Oczekujący", 7], ["Obecnie", 6], [*rest, 3]]
+  variants:
+    - row: 0
+      words: ["Nie", "ma", "żadnych", "oczekujących", "wniosków", "urlopowych", "."]
+      steps:
+        - [["ma", 80], ["znalazłem", 8], ["widzę", 6], ["mam", 3], [*rest, 3]]
+        - [["żadnych", 66], ["oczekujących", 16], ["obecnie", 8], ["takich", 7], [*rest, 3]]
+        - [["oczekujących", 75], ["wniosków", 10], ["nowych", 6], ["otwartych", 6], [*rest, 3]]
+        - [["wniosków", 81], ["próśb", 7], ["zgłoszeń", 6], ["podań", 3], [*rest, 3]]
+        - [["urlopowych", 73], [".", 13], ["pracownika", 8], ["o", 3], [*rest, 3]]
+        - [[".", 75], ["pracownika", 9], ["na", 7], ["w", 6], [*rest, 3]]
+    - row: 1
+      words: ["Brak", "oczekujących", "wniosków", "urlopowych", "."]
+      steps:
+        - [["oczekujących", 68], ["wniosków", 15], ["takich", 8], ["nowych", 6], [*rest, 3]]
+        - [["wniosków", 81], ["próśb", 7], ["zgłoszeń", 6], ["podań", 3], [*rest, 3]]
+        - [["urlopowych", 61], [".", 18], ["do", 10], ["na", 8], [*rest, 3]]
+        - [[".", 45], ["na", 35], ["w", 10], ["do", 7], [*rest, 3]]
+    - row: 2
+      words: ["Oczekujący", "wniosek", "urlopowy", "pracownika", "X", "został", "odrzucony", "."]
+      steps:
+        - [["wniosek", 78], ["urlop", 10], ["pracownik", 6], ["na", 3], [*rest, 3]]
+        - [["urlopowy", 71], ["pracownika", 15], ["został", 8], ["X", 3], [*rest, 3]]
+        - [["pracownika", 76], ["został", 12], ["X", 6], ["nr", 3], [*rest, 3]]
+        - [["X", 84], ["został", 7], ["Y", 3], ["nr", 3], [*rest, 3]]
+        - [["został", 74], ["jest", 12], ["nie", 8], ["zostanie", 3], [*rest, 3]]
+        - [["odrzucony", 50], ["zatwierdzony", 25], ["przyjęty", 13], ["anulowany", 9], [*rest, 3]]
+        - [[".", 79], ["przez", 9], ["dziś", 6], ["i", 3], [*rest, 3]]
+    - row: 3
+      words: ["Obecnie", "nie", "ma", "żadnych", "oczekujących", "wniosków", "urlopowych", "."]
+      steps:
+        - [["nie", 71], ["brak", 13], [",", 7], ["żaden", 6], [*rest, 3]]
+        - [["ma", 80], ["widzę", 8], ["znalazłem", 6], ["mam", 3], [*rest, 3]]
+        - [["żadnych", 73], ["oczekujących", 12], ["takich", 6], ["już", 6], [*rest, 3]]
+        - [["oczekujących", 75], ["wniosków", 10], ["nowych", 6], ["otwartych", 6], [*rest, 3]]
+        - [["wniosków", 81], ["próśb", 7], ["zgłoszeń", 6], ["podań", 3], [*rest, 3]]
+        - [["urlopowych", 73], [".", 13], ["pracownika", 8], ["o", 3], [*rest, 3]]
+        - [[".", 75], ["pracownika", 9], ["na", 7], ["w", 6], [*rest, 3]]
+  notes:
+    - "Zaczyna się od polecenia."
+    - "Model dostaje więcej niż polecenie. Całość to kontekst."
+    - "Cały kontekst zostaje pocięty na kawałki, czyli tokeny. Każdy token ma swój numer."
+    - "Każdy token staje się wektorem, czyli listą liczb."
+    - "Model przetwarza wektory warstwa po warstwie. Następne słowo zależy od ostatniego wektora."
+    - "Ostatni wektor jest porównywany z każdym słowem, które model zna. Każde słowo dostaje szansę."
+    - "Zostaje wylosowane jedno słowo. Ten sam kontekst, te same szanse. Zmienia się tylko wynik losowania."
+    - "Słowo trafia na koniec kontekstu i model zaczyna od nowa. Nic po drodze nie sprawdza, czy to prawda."
+  seeNotes:
+    - "Agent łączy wszystko w jeden kontekst i wysyła go modelowi."
+    - "Model dopisuje do kontekstu kolejny fragment. Prosi w nim, żeby agent wysłał zapytanie do systemu."
+    - "Agent czyta prośbę, wysyła zapytanie do systemu i dodaje wynik do kontekstu."
+    - "Agent wysyła cały kontekst jeszcze raz. Model niczego nie pamięta. Tym razem dopisuje odpowiedź."
+    - "To samo polecenie jeszcze raz. Kontekst jest taki sam jak na początku."
+    - "Tym razem model od razu dopisuje odpowiedź. Agent nie wysyła żadnego zapytania do systemu."
+---
+{% include "../deck.njk" %}

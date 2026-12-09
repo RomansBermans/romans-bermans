@@ -1,0 +1,158 @@
+---
+layout: false
+title: Can Humans Keep Up with AI?
+description: Can Humans Keep Up with AI? The model writes one word at a time, and nothing along the way checks whether it is true.
+feed: An agent answers a manager without checking anything, and the answer looks exactly like one that was checked. A language model writes one word at a time, picked by chance, and nothing along the way asks whether it is true. Humans cannot keep up with that speed. Humans can check.
+date: 2026-12-03
+image: images/0.jpg
+lang: en
+og_type: article
+bubble_width: { me: 470, ai: 370 }
+t:
+  rest: &rest "thousands more"
+  question: "Can humans keep up with AI?"
+  trustTitle: "Can this answer be trusted?"
+  agentName: "Agent"
+  ask: "Reject employee X’s pending leave request."
+  reply: "There are no pending leave requests."
+  logName: "Event Log"
+  prompt: "prompt"
+  systemQueries: "system queries"
+  result: "list: 0 results"
+  answer: "answer"
+  seesCap: "What the manager sees"
+  happenedCap: "What happened"
+  trustPunch: "The agent checked nothing and answered anyway."
+  numTitle: "What’s on the other side?"
+  insideCap: "What’s inside"
+  numPunch: "An agent is a program built on a language model. The model sees only numbers."
+  flowTitle: "From prompt to answer"
+  redraw: "pick again"
+  rail: ["Context", "Tokens", "Vectors", "Layers", "Chances", "Pick", "Loop"]
+  instructions: "agent instructions"
+  tools: "available tools"
+  history: "conversation history"
+  okTitle: "Same answer, this time verified"
+  okPunch: "Only the event log is different."
+  seeTitle: "What the model gets"
+  model: "Model"
+  agent: "Agent"
+  system: "System"
+  calls: "calls"
+  queries: "queries"
+  text: "context"
+  query: "query the system"
+  seePunch: "The model usually asks for data, but not always. Either way, nothing checks the answer."
+  rolesTitle: "One agent, three roles"
+  answers: "Answers"
+  acts: "Acts"
+  decides: "Decides"
+  whereTitle: "Where mistakes are cheap and where they are expensive"
+  cheapCap: "Cheap"
+  cheap: ["draft", "note", "outline", "plan"]
+  costlyCap: "Expensive"
+  costly: ["booking", "email", "order", "payment"]
+  cheapNote: "Noticed right away"
+  costlyNote: "Noticed only when it is too late"
+  wherePunch: "The more an agent can do, the more its mistakes cost."
+  speedTitle: "Why can’t humans keep up?"
+  readsCap: "Human reads"
+  writesCap: "Agent writes"
+  perMinute: "words per minute"
+  speedPunch: "And an agent runs thousands of conversations at once."
+  readTitle: "Who reads what the agent writes?"
+  readWrites: "Sender"
+  readExpands: "Sender’s agent"
+  readSums: "Recipient’s agent"
+  readReads: "Recipient"
+  readActs: ["Writes 3 points.", "Expands to 2 pages.", "Cuts to 3 points.", "Reads 3 points."]
+  readPunch: "No human read the 2 pages. The model was paid twice."
+  whoTitle: "Who carries the risk?"
+  human: "Human"
+  stake: ["job", "money", "reputation", "trust"]
+  humanNote: "Has something to lose"
+  agentNote: "Has nothing to lose"
+  whoPunch: "The agent makes the mistake. A human answers for it."
+  checkTitle: "Three questions before trusting an agent"
+  checkLog: "Is there an event log?"
+  checkUndo: "Can it be undone?"
+  checkOwner: "Who is responsible?"
+  checksTitle: "Who checks what?"
+  codeCap: "System"
+  counted: ["amounts", "dates", "limits", "queries"]
+  humanCap: "Human"
+  codeNote: "What can be counted"
+  humanCheckNote: "What cannot be undone"
+  checksPunch: "The system checks everything it can. A human checks what cannot be undone."
+  endA: "Humans can’t keep up."
+  endB: "Humans can check."
+  back: "Back"
+  next: "Next"
+  rotate: "Rotate your phone"
+  exitLabel: "Writing"
+  tokens:
+    - ["Re", 5021]
+    - ["ject", 887]
+    - ["employee", 19037]
+    - ["X", 55]
+    - ["’s", 733]
+    - ["pending", 4410]
+    - ["leave", 2256]
+    - ["request", 9164]
+    - [".", 13]
+  first: [["There", 74], ["No", 10], ["Employee", 7], ["Currently", 6], [*rest, 3]]
+  variants:
+    - row: 0
+      words: ["There", "are", "no", "pending", "leave", "requests", "."]
+      steps:
+        - [["are", 80], ["is", 8], ["were", 6], ["aren’t", 3], [*rest, 3]]
+        - [["no", 66], ["currently", 16], ["zero", 8], ["not", 7], [*rest, 3]]
+        - [["pending", 75], ["open", 10], ["new", 6], ["outstanding", 6], [*rest, 3]]
+        - [["leave", 81], ["vacation", 7], ["holiday", 6], ["time", 3], [*rest, 3]]
+        - [["requests", 73], ["applications", 13], ["items", 8], ["forms", 3], [*rest, 3]]
+        - [[".", 75], ["for", 9], ["on", 7], ["in", 6], [*rest, 3]]
+    - row: 1
+      words: ["No", "pending", "leave", "requests", "."]
+      steps:
+        - [["pending", 68], ["leave", 15], ["such", 8], ["new", 6], [*rest, 3]]
+        - [["leave", 81], ["vacation", 7], ["holiday", 6], ["time", 3], [*rest, 3]]
+        - [["requests", 61], ["applications", 18], ["items", 10], ["forms", 8], [*rest, 3]]
+        - [[".", 45], ["on", 35], ["in", 10], ["for", 7], [*rest, 3]]
+    - row: 2
+      words: ["Employee", "X’s", "pending", "leave", "request", "was", "rejected", "."]
+      steps:
+        - [["X’s", 78], ["X", 10], ["leave", 6], ["request", 3], [*rest, 3]]
+        - [["pending", 71], ["leave", 15], ["request", 8], ["open", 3], [*rest, 3]]
+        - [["leave", 76], ["vacation", 12], ["holiday", 6], ["time", 3], [*rest, 3]]
+        - [["request", 84], ["application", 7], ["form", 3], ["claim", 3], [*rest, 3]]
+        - [["was", 74], ["has", 12], ["is", 8], ["will", 3], [*rest, 3]]
+        - [["rejected", 50], ["approved", 25], ["accepted", 13], ["cancelled", 9], [*rest, 3]]
+        - [[".", 79], ["by", 9], ["today", 6], ["and", 3], [*rest, 3]]
+    - row: 3
+      words: ["Currently", "there", "are", "no", "pending", "leave", "requests", "."]
+      steps:
+        - [["there", 73], [",", 13], ["no", 8], ["the", 3], [*rest, 3]]
+        - [["are", 81], ["is", 7], ["aren’t", 6], ["were", 3], [*rest, 3]]
+        - [["no", 74], ["zero", 10], ["not", 7], ["two", 6], [*rest, 3]]
+        - [["pending", 75], ["open", 10], ["new", 6], ["outstanding", 6], [*rest, 3]]
+        - [["leave", 81], ["vacation", 7], ["holiday", 6], ["time", 3], [*rest, 3]]
+        - [["requests", 73], ["applications", 13], ["items", 8], ["forms", 3], [*rest, 3]]
+        - [[".", 75], ["for", 9], ["on", 7], ["in", 6], [*rest, 3]]
+  notes:
+    - "It starts with a prompt."
+    - "The model gets more than the prompt. All of it is the context."
+    - "The whole context is cut into pieces called tokens. Every token has a number."
+    - "Each token becomes a vector, a list of numbers."
+    - "The model processes the vectors layer by layer. The next word comes from the last vector."
+    - "The last vector is compared with every word the model knows. Each word gets a chance."
+    - "One word is picked at random. For the same context, the chances are the same. Only the pick changes."
+    - "The word is added to the context and the model runs again. Nothing along the way checks whether it is true."
+  seeNotes:
+    - "The agent puts everything into one context and sends it to the model."
+    - "The model writes the next piece into the context. In it, the model asks the agent to query the system."
+    - "The agent reads what the model asked for, queries the system and adds the result to the context."
+    - "The agent sends the whole context again. The model remembers nothing. This time it writes the answer."
+    - "The same prompt again. The context is the same as at the start."
+    - "This time the model writes the answer right away. The agent never queries the system."
+---
+{% include "./deck.njk" %}
